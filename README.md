@@ -1,2 +1,2 @@
 # git-local-project
-This change was made directly on GitHub.
+This change was made locally
