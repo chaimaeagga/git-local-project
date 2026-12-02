@@ -1,1 +1,2 @@
 My first local git project
+Learning git and github
